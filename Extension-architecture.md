@@ -3,7 +3,7 @@ Fall provides the following extension types.
 | Extension type | Description                                                                                                    |
 | -------------- | -------------------------------------------------------------------------------------------------------------- |
 | Source         | Source is responsible to return a `ReadableStream` of items that produce items asynchronously                                 |
-| Projector      | Projector is responsible to project (modify, filter, sort, etc.) items with the query from the query component |
+| Projector      | Projector is responsible to project items with the query from the query component |
 | Renderer       | Renderer is responsible to produce rendered items from visible items for the select component                  |
 | Previewer      | Previewer is responsible to produce a preview content of the cursor item for the preview component             |
 | Action         | Action is responsible to perform operations on the cursor, selected, or projected items                        |
