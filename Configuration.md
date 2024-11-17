@@ -1,3 +1,5 @@
+In Fall, configurations that leverage Vim’s built-in functionality are categorized as “Configuration.” This includes settings such as key mappings, highlights, and buffer option modifications.
+
 ## Mappings
 
 See [Mappings](./Mappings) page for entire mapping list and way to configure.
