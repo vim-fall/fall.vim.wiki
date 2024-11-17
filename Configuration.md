@@ -158,8 +158,6 @@ vim.api.nvim_create_autocmd("User", {
 ```
 ## FileType
 
-# Fall FileTypes
-
 | FileType      | Description                                  |
 | :------------ | :------------------------------------------ |
 | `fall-input`  | FileType for the input component.           |
@@ -181,3 +179,5 @@ augroup my_fall_config
   autocmd FileType fall-help call s:my_fall_config()
 augroup END
 ```
+
+Use `FallPreviewRendered:{filename}` autocmd instead to configure the preview component.
