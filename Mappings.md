@@ -1,39 +1,38 @@
 ## Default mappings
-
-| Key Mapping    | Description                                                         | Plug Mapping                                |
-| :------------- | :------------------------------------------------------------------ | :------------------------------------------ |
-| `<C-t>`        | Move the cursor to the first item in the list component             | `<Plug>(fall-list-first)`                   |
-| `<C-g>`        | Move the cursor to the last item in the list component              | `<Plug>(fall-list-last)`                    |
-| `<C-p>`        | Move the cursor to the previous item in the list component          | `<Plug>(fall-list-prev)`                    |
-| `<C-n>`        | Move the cursor to the next item in the list component              | `<Plug>(fall-list-next)`                    |
-| `<C-u>`        | Move the cursor up in the list component by the value of `&scroll`  | `<Plug>(fall-list-prev:scroll)`             |
-| `<C-d>`        | Move the cursor down in the list component by the value of `&scroll`| `<Plug>(fall-list-next:scroll)`             |
-| `<PageUp>`     | Scroll the content of the list component to the left                | `<Plug>(fall-list-left)`                    |
-| `<PageDown>`   | Scroll the content of the list component to the right               | `<Plug>(fall-list-right)`                   |
-| `<S-PageUp>`   | Scroll the content of the list component to the left by `&scroll`   | `<Plug>(fall-list-left:scroll)`             |
-| `<S-PageDown>` | Scroll the content of the list component to the right by `&scroll`  | `<Plug>(fall-list-right:scroll)`            |
-| `<C-,>`        | Select the current item in the list component                       | `<Plug>(fall-select)`                       |
-| `<C-.>`        | Select all items in the list component                              | `<Plug>(fall-select-all)`                   |
-| `<C-j>`        | Select and move the cursor to the next item in the list component   | `<Plug>(fall-select)<Plug>(fall-list-next)` |
-| `<C-k>`        | Move the cursor to the previous item and select it in the list component | `<Plug>(fall-list-prev)<Plug>(fall-select)` |
-| `<M-Home>`     | Move the cursor to the first line in the preview component          | `<Plug>(fall-preview-first)`                |
-| `<M-End>`      | Move the cursor to the last line in the preview component           | `<Plug>(fall-preview-last)`                 |
-| `<M-Up>`       | Move the cursor to the previous line in the preview component       | `<Plug>(fall-preview-prev)`                 |
-| `<M-Down>`     | Move the cursor to the next line in the preview component           | `<Plug>(fall-preview-next)`                 |
-| `<S-Up>`       | Move the cursor up in the preview component by the value of `&scroll`| `<Plug>(fall-preview-prev:scroll)`          |
-| `<S-Down>`     | Move the cursor down in the preview component by the value of `&scroll`| `<Plug>(fall-preview-next:scroll)`          |
-| `<M-Left>`     | Scroll the content of the preview component to the left             | `<Plug>(fall-preview-left)`                 |
-| `<M-Right>`    | Scroll the content of the preview component to the right            | `<Plug>(fall-preview-right)`                |
-| `<S-Left>`     | Scroll the content of the preview component to the left by `&scroll`| `<Plug>(fall-preview-left:scroll)`          |
-| `<S-Right>`    | Scroll the content of the preview component to the right by `&scroll`| `<Plug>(fall-preview-right:scroll)`         |
-| `<Tab>`        | Open an action selector to execute an action                        | `<Plug>(fall-action-select)`                |
-| `<F1>`         | Open or close the help window                                       | `<Plug>(fall-help)`                         |
-| `<S-Home>`     | Go to the previous page in the help window                          | `<Plug>(fall-help-prev)`                    |
-| `<S-End>`      | Go to the next page in the help window                              | `<Plug>(fall-help-next)`                    |
-| `<F2>`         | Switch to the next matcher in the current picker                    | `<Plug>(fall-switch-matcher-next)`          |
-| `<F3>`         | Switch to the next sorter in the current picker                     | `<Plug>(fall-switch-sorter-next)`           |
-| `<F4>`         | Switch to the next renderer in the current picker                   | `<Plug>(fall-switch-renderer-next)`         |
-| `<F5>`         | Switch to the next previewer in the current picker                  | `<Plug>(fall-switch-previewer-next)`        |
+| Key Mapping                                | Description                                                         
+| :----------------------------------------- | :------------------------------------------------------------------
+| `<C-t>`<br><sup>`<Plug>(fall-list-first)`</sup>        | Move the cursor to the first item in the list component            
+| `<C-g>`<br><sup>`<Plug>(fall-list-last)`</sup>         | Move the cursor to the last item in the list component             
+| `<C-p>`<br><sup>`<Plug>(fall-list-prev)`</sup>         | Move the cursor to the previous item in the list component         
+| `<C-n>`<br><sup>`<Plug>(fall-list-next)`</sup>         | Move the cursor to the next item in the list component             
+| `<C-u>`<br><sup>`<Plug>(fall-list-prev:scroll)`</sup>  | Move the cursor up in the list component by the value of `&scroll` 
+| `<C-d>`<br><sup>`<Plug>(fall-list-next:scroll)`</sup>  | Move the cursor down in the list component by the value of `&scroll`
+| `<PageUp>`<br><sup>`<Plug>(fall-list-left)`</sup>      | Scroll the content of the list component to the left               
+| `<PageDown>`<br><sup>`<Plug>(fall-list-right)`</sup>   | Scroll the content of the list component to the right              
+| `<S-PageUp>`<br><sup>`<Plug>(fall-list-left:scroll)`</sup> | Scroll the content of the list component to the left by `&scroll`  
+| `<S-PageDown>`<br><sup>`<Plug>(fall-list-right:scroll)`</sup> | Scroll the content of the list component to the right by `&scroll` 
+| `<C-,>`<br><sup>`<Plug>(fall-select)`</sup>            | Select the current item in the list component                      
+| `<C-.>`<br><sup>`<Plug>(fall-select-all)`</sup>        | Select all items in the list component                             
+| `<C-j>`<br><sup>`<Plug>(fall-select)<Plug>(fall-list-next)`</sup> | Select and move the cursor to the next item in the list component  
+| `<C-k>`<br><sup>`<Plug>(fall-list-prev)<Plug>(fall-select)`</sup> | Move the cursor to the previous item and select it in the list component 
+| `<M-Home>`<br><sup>`<Plug>(fall-preview-first)`</sup>  | Move the cursor to the first line in the preview component         
+| `<M-End>`<br><sup>`<Plug>(fall-preview-last)`</sup>    | Move the cursor to the last line in the preview component          
+| `<M-Up>`<br><sup>`<Plug>(fall-preview-prev)`</sup>     | Move the cursor to the previous line in the preview component      
+| `<M-Down>`<br><sup>`<Plug>(fall-preview-next)`</sup>   | Move the cursor to the next line in the preview component          
+| `<S-Up>`<br><sup>`<Plug>(fall-preview-prev:scroll)`</sup> | Move the cursor up in the preview component by the value of `&scroll` 
+| `<S-Down>`<br><sup>`<Plug>(fall-preview-next:scroll)`</sup> | Move the cursor down in the preview component by the value of `&scroll` 
+| `<M-Left>`<br><sup>`<Plug>(fall-preview-left)`</sup>   | Scroll the content of the preview component to the left            
+| `<M-Right>`<br><sup>`<Plug>(fall-preview-right)`</sup> | Scroll the content of the preview component to the right           
+| `<S-Left>`<br><sup>`<Plug>(fall-preview-left:scroll)`</sup> | Scroll the content of the preview component to the left by `&scroll`
+| `<S-Right>`<br><sup>`<Plug>(fall-preview-right:scroll)`</sup> | Scroll the content of the preview component to the right by `&scroll`
+| `<Tab>`<br><sup>`<Plug>(fall-action-select)`</sup>     | Open an action selector to execute an action                       
+| `<F1>`<br><sup>`<Plug>(fall-help)`</sup>               | Open or close the help window                                      
+| `<S-Home>`<br><sup>`<Plug>(fall-help-prev)`</sup>      | Go to the previous page in the help window                         
+| `<S-End>`<br><sup>`<Plug>(fall-help-next)`</sup>       | Go to the next page in the help window                             
+| `<F2>`<br><sup>`<Plug>(fall-switch-matcher-next)`</sup>| Switch to the next matcher in the current picker                   
+| `<F3>`<br><sup>`<Plug>(fall-switch-sorter-next)`</sup> | Switch to the next sorter in the current picker                    
+| `<F4>`<br><sup>`<Plug>(fall-switch-renderer-next)`</sup>| Switch to the next renderer in the current picker                  
+| `<F5>`<br><sup>`<Plug>(fall-switch-previewer-next)`</sup>| Switch to the next previewer in the current picker                 
 
 The default mappings are optimized for full keyboard usage, following a design philosophy where list operations are centered around the home row, preview operations are handled near the arrow keys, and other actions are assigned to function keys.
 The default mappings are defined in [`./plugin/fall/mapping.vim`](https://github.com/vim-fall/fall.vim/blob/main/plugin/fall/mapping.vim).
