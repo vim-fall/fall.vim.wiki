@@ -11,22 +11,22 @@ Fall decomposes the functionality of a Fuzzy Finder into the following modules:
 | Renderer    | Processes sorted items from the Sorter for user display.                                  |
 | Previewer   | Generates content for previewing the currently selected item.                             |
 | Action      | Executes actions on the selected target item.                                             |
-
+| Refiner     | Applies to Source or Curator to refine and process generated items.                       |
 
 ![image](https://github.com/user-attachments/assets/d7e8f2b3-a22b-4a77-bfb2-11c0c02fb879)
 
-In addition, Fall provides the following features to refine and combine individual modules:
+In addition, Fall provides the following functions to refine and compose individual modules:
 
 | Name               | Description                                                                                               |
 |--------------------|-----------------------------------------------------------------------------------------------------------|
-| Source refiner (`refineSource`)     | Applies to Source to refine and process generated items.                                                  |
-| Curator refiner (`refineCurator`)    | Applies to Curator to refine and process generated items.                                                 |
-| Source composer (`composeSources`)    | Combines multiple Sources to create a new Source that sequentially retrieves items from all Sources.      |
-| Matcher composer (`composeMatchers`)   | Combines multiple Matchers to create a new Matcher that filters items through all Matchers.               |
-| Curator composer (`composeCurators`)   | Combines multiple Curators to create a new Curator that retrieves items through all Curators.             |
-| Sorter composer (`composeSorters`)    | Combines multiple Sorters to create a new Sorter that sorts items through all Sorters.                    |
-| Renderer composer (`composeRenderers`)  | Combines multiple Renderers to create a new Renderer that processes items through all Renderers.          |
-| Previewer composer (`composePreviewers`) | Combines multiple Previewers to create a new Previewer that generates content from any of the Previewers. |
+| `refineSource`     | Applies multiple Refiners to Source to refine and process generated items.                                |
+| `refineCurator`    | Applies multiple Refiners to Curator to refine and process generated items.                               |
+| `composeSources`   | Combines multiple Sources to create a new Source that sequentially retrieves items from all Sources.      |
+| `composeMatchers`  | Combines multiple Matchers to create a new Matcher that filters items through all Matchers.               |
+| `composeCurators`  | Combines multiple Curators to create a new Curator that retrieves items through all Curators.             |
+| `composeSorters`   | Combines multiple Sorters to create a new Sorter that sorts items through all Sorters.                    |
+| `composeRenderers` | Combines multiple Renderers to create a new Renderer that processes items through all Renderers.          |
+| `composePreviewers` | Combines multiple Previewers to create a new Previewer that generates content from any of the Previewers. |
 
 By combining these modules, Fall enables flexible functionality.
 
