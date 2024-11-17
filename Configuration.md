@@ -158,8 +158,26 @@ vim.api.nvim_create_autocmd("User", {
 ```
 ## FileType
 
+# Fall FileTypes
+
 | FileType      | Description                                  |
 | :------------ | :------------------------------------------ |
 | `fall-input`  | FileType for the input component.           |
 | `fall-list`   | FileType for the list component.            |
 | `fall-help`   | FileType for the help component.            |
+
+All components, except the preview, have unique `FileType`s listed above. This allows users to use `FileType` autocmd to apply specific configurations, such as:
+
+```vim
+function! s:my_fall_config() abort
+  " Disable the 'list' option for Fall's components
+  setlocal nolist
+endfunction
+
+augroup my_fall_config
+  autocmd!
+  autocmd FileType fall-input call s:my_fall_config()
+  autocmd FileType fall-list call s:my_fall_config()
+  autocmd FileType fall-help call s:my_fall_config()
+augroup END
+```
