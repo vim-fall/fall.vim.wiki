@@ -1,5 +1,3 @@
-# Fall Extensions
-
 Extensions for **Fall** are functions that return objects matching the types of modules defined in [`@vim-fall/core`]. During development, you will typically use helper functions provided by [`@vim-fall/std`] such as `defineXXXXX`, as shown in the example below.
 
 ```typescript
