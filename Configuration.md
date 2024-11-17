@@ -18,6 +18,62 @@ See [Mappings](./Mappings) page for entire mapping list and way to configure.
 | `FallHelpMappingRhs`          | Highlight for the right-hand side of mappings in the help component. Defaults to `Title`.   |
 | `FallHelpMappingOperator`     | Highlight for operators in the help component. Defaults to `Operator`.                      |
 
+For example:
+
+##### Vim
+
+```vim
+function! s:my_fall_highlight() abort
+  highlight FallNormal ctermfg=Blue ctermbg=Black guifg=#0000FF guibg=#000000
+  highlight FallBorder ctermfg=Green guifg=#00FF00
+  highlight FallInputHeader cterm=bold ctermfg=Yellow guifg=#FFFF00 gui=bold
+  highlight FallInputCounter ctermfg=Gray guifg=#808080
+  highlight FallInputCursor ctermfg=Red guifg=#FF0000 gui=underline
+  highlight FallListMatch ctermbg=Yellow guibg=#FFA500
+  highlight FallListSelected cterm=reverse gui=reverse
+  highlight FallHelpHeader cterm=italic ctermfg=Cyan guifg=#00FFFF gui=italic
+  highlight FallHelpMappingLhs ctermfg=Magenta guifg=#FF00FF
+  highlight FallHelpMappingRhs cterm=bold ctermfg=Green guifg=#00FF00 gui=bold
+  highlight FallHelpMappingOperator ctermfg=DarkGray guifg=#A9A9A9
+endfunction
+
+augroup fall_plugin_highlight
+  autocmd!
+  autocmd ColorScheme * call s:my_fall_highlight()
+augroup END
+
+call s:my_fall_highlight()
+```
+
+##### Lua (by ChatGPT)
+
+```lua
+local function my_fall_highlight()
+  vim.api.nvim_set_hl(0, "FallNormal", { ctermfg = "Blue", ctermbg = "Black", fg = "#0000FF", bg = "#000000" })
+  vim.api.nvim_set_hl(0, "FallBorder", { ctermfg = "Green", fg = "#00FF00" })
+  vim.api.nvim_set_hl(0, "FallInputHeader", { cterm = { "bold" }, ctermfg = "Yellow", fg = "#FFFF00", bold = true })
+  vim.api.nvim_set_hl(0, "FallInputCounter", { ctermfg = "Gray", fg = "#808080" })
+  vim.api.nvim_set_hl(0, "FallInputCursor", { ctermfg = "Red", fg = "#FF0000", underline = true })
+  vim.api.nvim_set_hl(0, "FallListMatch", { ctermbg = "Yellow", bg = "#FFA500" })
+  vim.api.nvim_set_hl(0, "FallListSelected", { cterm = { "reverse" }, reverse = true })
+  vim.api.nvim_set_hl(0, "FallHelpHeader", { cterm = { "italic" }, ctermfg = "Cyan", fg = "#00FFFF", italic = true })
+  vim.api.nvim_set_hl(0, "FallHelpMappingLhs", { ctermfg = "Magenta", fg = "#FF00FF" })
+  vim.api.nvim_set_hl(0, "FallHelpMappingRhs", { cterm = { "bold" }, ctermfg = "Green", fg = "#00FF00", bold = true })
+  vim.api.nvim_set_hl(0, "FallHelpMappingOperator", { ctermfg = "DarkGray", fg = "#A9A9A9" })
+end
+
+-- Define an autocmd group for setting highlights after colorscheme changes
+vim.api.nvim_create_augroup("FallPluginHighlight", { clear = true })
+vim.api.nvim_create_autocmd("ColorScheme", {
+  group = "FallPluginHighlight",
+  callback = my_fall_highlight,
+})
+
+-- Apply the highlights immediately
+my_fall_highlight()
+```
+
+
 ## Sign
 
 | Sign Name                     | Description                                                                                 |
