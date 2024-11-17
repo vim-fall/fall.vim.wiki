@@ -123,7 +123,7 @@ augroup my_fall_mapping
 augroup END
 ```
 
-##### Lua
+##### Lua (by ChatGPT)
 
 ```lua
 -- Function to define mappings for all pickers
@@ -150,17 +150,12 @@ local function fall_mappings_file()
   vim.keymap.map("c", "<C-t>", "<Cmd>call fall#action('open:tabedit')<CR>", opts)
 end
 
--- Autocommand group for picker mappings
 vim.api.nvim_create_augroup("MyFallMappings", { clear = true })
-
--- Apply mappings for all pickers
 vim.api.nvim_create_autocmd("User", {
   group = "MyFallMappings",
   pattern = "FallPickerEnter:*",
   callback = fall_mappings,
 })
-
--- Apply mappings specifically for the "file" picker
 vim.api.nvim_create_autocmd("User", {
   group = "MyFallMappings",
   pattern = "FallPickerEnter:file",
@@ -176,7 +171,7 @@ As shown in the example above, users can disable specific default mappings by re
 let g:fall_disable_default_mapping = v:true
 ```
 
-##### Lua
+##### Lua (by ChatGPT)
 
 ```lua
 vim.g.fall_disable_default_mapping = true
