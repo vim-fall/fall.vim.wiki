@@ -168,8 +168,8 @@ All components, except the preview, have unique `FileType`s listed above. This a
 
 ```vim
 function! s:my_fall_config() abort
-  " Disable the 'list' option for Fall's components
-  setlocal nolist
+  " Enable the 'list' option for Fall's components
+  setlocal list
 endfunction
 
 augroup my_fall_config
