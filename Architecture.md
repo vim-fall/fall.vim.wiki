@@ -5,7 +5,7 @@ Fall decomposes the functionality of a Fuzzy Finder into the following modules:
 | Coordinator | A module that determines the style and layout of the picker.                              |
 | Theme       | A theme structure used to define the style of the picker.                                 |
 | Source      | Retrieves data from arbitrary sources and generates an `AsyncIterableIterator` of items.  |
-| Matcher     | Filters the `AsyncIterableIterator` received from the Source based on user input.         |
+| Matcher     | Filters the items received from the Source based on user input and generates an `AsyncIterableIterator` of filtered items.         |
 | Curator     | Combines Source and Matcher, performing data retrieval and filtering based on user input. |
 | Sorter      | Sorts items in-place received from the Matcher or Curator.                                         |
 | Renderer    | Processes sorted items in-place from the Sorter for user display.                                  |
