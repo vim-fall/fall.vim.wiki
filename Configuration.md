@@ -62,14 +62,12 @@ local function my_fall_style()
   vim.api.nvim_set_hl(0, "FallHelpMappingOperator", { ctermfg = "DarkGray", fg = "#A9A9A9" })
 end
 
--- Define an autocmd group for setting highlights after colorscheme changes
 vim.api.nvim_create_augroup("FallPluginStyle", { clear = true })
 vim.api.nvim_create_autocmd("ColorScheme", {
   group = "FallPluginStyle",
   callback = my_fall_style,
 })
 
--- Apply the highlights immediately
 my_fall_style()
 ```
 
@@ -95,6 +93,22 @@ augroup fall_plugin_style
 augroup END
 
 call s:my_fall_style()
+```
+
+##### Lua (by ChatGPT)
+
+```lua
+local function my_fall_style()
+  vim.fn.sign_define("FallListSelected", { text = "*" })
+end
+
+vim.api.nvim_create_augroup("FallPluginStyle", { clear = true })
+vim.api.nvim_create_autocmd("ColorScheme", {
+  group = "FallPluginStyle",
+  callback = my_fall_style,
+})
+
+my_fall_style()
 ```
 
 ## FileType
