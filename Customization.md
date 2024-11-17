@@ -58,4 +58,4 @@ above. The `main` function receives the following arguments:
 Users can utilize these functions to define Pickers and customize their
 configurations.
 
-See [`@vim-fall/std/builtin`](https://jsr.io/@vim-fall/std/doc/builtin) for available official builtin extensions and [`@vim-fall/extra`](https://jsr.io/@vim-fall/extra/doc) for available official extra extensions.
+See [`@vim-fall/std/builtin`](https://jsr.io/@vim-fall/std/doc/builtin) for available official builtin extensions and [`@vim-fall/extra`](https://jsr.io/@vim-fall/extra/doc) for available official extra extensions.　And see [`default.custom.ts`](https://github.com/vim-fall/fall.vim/blob/main/denops/fall/_assets/default.custom.ts) for the latest default customization file.
