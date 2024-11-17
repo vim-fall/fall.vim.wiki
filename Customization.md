@@ -15,6 +15,9 @@ Fall decomposes the functionality of a Fuzzy Finder into the following modules:
 | Renderer    | Processes sorted items from the Sorter for user display.                                          |
 | Previewer   | Generates content for previewing the currently selected item.                                     |
 
+
+![image](https://github.com/user-attachments/assets/d7e8f2b3-a22b-4a77-bfb2-11c0c02fb879)
+
 In addition, Fall provides the following features to refine and combine individual modules:
 
 | Name               | Description                                                                                               |
