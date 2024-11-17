@@ -166,6 +166,8 @@ vim.api.nvim_create_autocmd("User", {
 
 All components, except the preview, have unique `FileType`s listed above. This allows users to use `FileType` autocmd to apply specific configurations, such as:
 
+#####Vim
+
 ```vim
 function! s:my_fall_config() abort
   " Enable the 'list' option for Fall's components
@@ -180,4 +182,20 @@ augroup my_fall_config
 augroup END
 ```
 
+##### Lua (by ChatGPT)
+
+```lua
+local function my_fall_config()
+  -- Enable the 'list' option for Fall's components
+  vim.opt_local.list = true
+end
+
+vim.api.nvim_create_augroup("my_fall_config", { clear = true })
+
+vim.api.nvim_create_autocmd("FileType", {
+  group = "my_fall_config",
+  pattern = { "fall-input", "fall-list", "fall-help" },
+  callback = my_fall_config,
+})
+```
 Use `FallPreviewRendered:{filename}` autocmd instead to configure the preview component.
