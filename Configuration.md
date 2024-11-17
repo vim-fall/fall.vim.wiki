@@ -123,6 +123,8 @@ my_fall_style()
 
 `FallPickerEnter:{name}` is used to configure [Mappings](./Mappings). User may want to use `FallPreviewRenderered:{filename}` autocmd to apply buffer or window options like
 
+##### Vim
+
 ```vim
 function! s:my_fall_preview() abort
   " Disable number/relativenumber on the preview component
@@ -135,6 +137,23 @@ augroup my_fall_preview
 augroup END
 ```
 
+##### Lua (by ChatGPT)
+
+```lua
+local function my_fall_preview()
+  -- Disable line numbers and relative line numbers in the preview component
+  vim.opt_local.number = false
+  vim.opt_local.relativenumber = false
+end
+
+vim.api.nvim_create_augroup("MyFallPreview", { clear = true })
+
+vim.api.nvim_create_autocmd("User", {
+  group = "MyFallPreview",
+  pattern = "FallPreviewRendered:*",
+  callback = my_fall_preview,
+})
+```
 ## FileType
 
 | FileType      | Description                                  |
