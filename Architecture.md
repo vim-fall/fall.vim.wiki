@@ -27,6 +27,7 @@ In addition, Fall provides the following functions to refine and compose individ
 | `composeSorters`   | Combines multiple Sorters to create a new Sorter that sorts items through all Sorters.                    |
 | `composeRenderers` | Combines multiple Renderers to create a new Renderer that processes items through all Renderers.          |
 | `composePreviewers` | Combines multiple Previewers to create a new Previewer that generates content from any of the Previewers. |
+| `composeActions` | Combines multiple Actions to create a new Action that invokes all Actions. |
 
 By combining these modules, Fall enables flexible functionality.
 
