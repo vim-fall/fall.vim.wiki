@@ -111,6 +111,30 @@ vim.api.nvim_create_autocmd("ColorScheme", {
 my_fall_style()
 ```
 
+## User autocmd
+
+| Event Name                     | Description                                                                                  |
+| :----------------------------- | :------------------------------------------------------------------------------------------- |
+| `FallPickerEnter:{name}`       | Triggered when a picker is opened. `{name}` represents the name of the picker.               |
+| `FallPickerLeave:{name}`       | Triggered when a picker is closed. `{name}` represents the name of the picker.               |
+| `FallCustomLoaded`             | Triggered when the user customization file is loaded.                                        |
+| `FallCustomRecached`           | Triggered after the user customization file has been re-cached.                              |
+| `FallPreviewRendered:{filename}` | Triggered when the preview is rendered. `{filename}` represents the name of the previewed file. |
+
+`FallPickerEnter:{name}` is used to configure [Mappings](./Mappings). User may want to use `FallPreviewRenderered:{filename}` autocmd to apply buffer or window options like
+
+```vim
+function! s:my_fall_preview() abort
+  " Disable number/relativenumber on the preview component
+  setlocal nonumber norelativenumber
+endfunction
+
+augroup my_fall_preview
+  autocmd!
+  autocmd User FallPreviewRendered:* call s:my_fall_preview()
+augroup END
+```
+
 ## FileType
 
 | FileType      | Description                                  |
