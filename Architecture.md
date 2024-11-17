@@ -44,14 +44,14 @@ const source = refineSource(
 );
 ```
 
-Similarly, the following example shows how to create a Renderer that displays NerdFont icons and relative paths:
+Similarly, the following example shows how to create an Action that change directory and open.
 
 ```typescript
-import { composeRenderer } from "jsr:@vim-fall/std"
+import { composeActions } from "jsr:@vim-fall/std"
 import * as builtin from "jsr:@vim-fall/std/builtin"
 
-const renderer = composeRenderer(
-  builtin.renderer.nerdfont,
-  builtin.renderer.relativePath,
+const action = composeActions(
+  builtin.action.cd,
+  builtin.action.open,
 );
 ```
