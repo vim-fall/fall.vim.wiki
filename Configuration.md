@@ -23,7 +23,7 @@ For example:
 ##### Vim
 
 ```vim
-function! s:my_fall_highlight() abort
+function! s:my_fall_style() abort
   highlight FallNormal ctermfg=Blue ctermbg=Black guifg=#0000FF guibg=#000000
   highlight FallBorder ctermfg=Green guifg=#00FF00
   highlight FallInputHeader cterm=bold ctermfg=Yellow guifg=#FFFF00 gui=bold
@@ -37,18 +37,18 @@ function! s:my_fall_highlight() abort
   highlight FallHelpMappingOperator ctermfg=DarkGray guifg=#A9A9A9
 endfunction
 
-augroup fall_plugin_highlight
+augroup fall_plugin_style
   autocmd!
-  autocmd ColorScheme * call s:my_fall_highlight()
+  autocmd ColorScheme * call s:my_fall_style()
 augroup END
 
-call s:my_fall_highlight()
+call s:my_fall_style()
 ```
 
 ##### Lua (by ChatGPT)
 
 ```lua
-local function my_fall_highlight()
+local function my_fall_style()
   vim.api.nvim_set_hl(0, "FallNormal", { ctermfg = "Blue", ctermbg = "Black", fg = "#0000FF", bg = "#000000" })
   vim.api.nvim_set_hl(0, "FallBorder", { ctermfg = "Green", fg = "#00FF00" })
   vim.api.nvim_set_hl(0, "FallInputHeader", { cterm = { "bold" }, ctermfg = "Yellow", fg = "#FFFF00", bold = true })
@@ -63,14 +63,14 @@ local function my_fall_highlight()
 end
 
 -- Define an autocmd group for setting highlights after colorscheme changes
-vim.api.nvim_create_augroup("FallPluginHighlight", { clear = true })
+vim.api.nvim_create_augroup("FallPluginStyle", { clear = true })
 vim.api.nvim_create_autocmd("ColorScheme", {
-  group = "FallPluginHighlight",
-  callback = my_fall_highlight,
+  group = "FallPluginStyle",
+  callback = my_fall_style,
 })
 
 -- Apply the highlights immediately
-my_fall_highlight()
+my_fall_style()
 ```
 
 
@@ -79,6 +79,23 @@ my_fall_highlight()
 | Sign Name                     | Description                                                                                 |
 | :---------------------------- | :------------------------------------------------------------------------------------------ |
 | `FallListSelected`            | Indicator sign for the selected item in the list component. Defaults to `'»'`.              |
+
+For example:
+
+##### Vim
+
+```vim
+function! s:my_fall_style() abort
+  sign define FallListSelected text=*
+endfunction
+
+augroup fall_plugin_style
+  autocmd!
+  autocmd ColorScheme * call s:my_fall_style()
+augroup END
+
+call s:my_fall_style()
+```
 
 ## FileType
 
