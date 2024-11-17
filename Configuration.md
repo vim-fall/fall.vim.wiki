@@ -1,3 +1,7 @@
+## Mappings
+
+See [Mappings](./Mappings) page for entire mapping list and way to configure.
+
 ## Highlight
 
 | Highlight Group               | Description                                                                                 |
@@ -19,3 +23,11 @@
 | Sign Name                     | Description                                                                                 |
 | :---------------------------- | :------------------------------------------------------------------------------------------ |
 | `FallListSelected`            | Indicator sign for the selected item in the list component. Defaults to `'»'`.              |
+
+## FileType
+
+| FileType      | Description                                  |
+| :------------ | :------------------------------------------ |
+| `fall-input`  | FileType for the input component.           |
+| `fall-list`   | FileType for the list component.            |
+| `fall-help`   | FileType for the help component.            |
