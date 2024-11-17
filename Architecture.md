@@ -7,8 +7,8 @@ Fall decomposes the functionality of a Fuzzy Finder into the following modules:
 | Source      | Retrieves data from arbitrary sources and generates an `AsyncIterableIterator` of items.  |
 | Matcher     | Filters the `AsyncIterableIterator` received from the Source based on user input.         |
 | Curator     | Combines Source and Matcher, performing data retrieval and filtering based on user input. |
-| Sorter      | Sorts items received from the Matcher or Curator.                                         |
-| Renderer    | Processes sorted items from the Sorter for user display.                                  |
+| Sorter      | Sorts items in-place received from the Matcher or Curator.                                         |
+| Renderer    | Processes sorted items in-place from the Sorter for user display.                                  |
 | Previewer   | Generates content for previewing the currently selected item.                             |
 | Action      | Executes actions on the selected target item.                                             |
 | Refiner     | Applies to Source or Curator to refine and process generated items.                       |
