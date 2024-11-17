@@ -163,7 +163,7 @@ vim.api.nvim_create_autocmd("User", {
 })
 ```
 
-As shown in the example above, users can disable specific default mappings by remapping them to `<Nop>`. If you want to completely disable the default mappings, you can use the `g:fall_disable_default_mapping` global variable as follows:
+As shown in the example above, users can disable specific default mappings by mapping them from `<Nop>`. If you want to completely disable the default mappings, you can use the `g:fall_disable_default_mapping` global variable as follows:
 
 ##### Vim
 
