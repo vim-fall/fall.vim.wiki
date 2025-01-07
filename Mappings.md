@@ -100,9 +100,9 @@ function! s:fall_mappings() abort
   " Use <Up> and <Down> to navigate the list component instead of <C-p> and <C-n>.
   cnoremap <silent> <Up> <Plug>(fall-list-prev)
   cnoremap <silent> <Down> <Plug>(fall-list-next)
-  " Disable horizontal scrolling mappings for the list component by mapping them from <Nop>.
-  cnoremap <silent> <Nop> <Plug>(fall-list-left)
-  cnoremap <silent> <Nop> <Plug>(fall-list-right)
+  " Disable <PageUp> and <PageDown> horizontal scrolling mappings in the list component.
+  cnoremap <silent> <PageUp> <Nop>
+  cnoremap <silent> <PageDown> <Nop>
 endfunction
 
 " These mappings will only be available for the "file" picker.
@@ -134,9 +134,9 @@ local function fall_mappings()
   vim.keymap.map("c", "<Up>", "<Plug>(fall-list-prev)", opts)
   vim.keymap.map("c", "<Down>", "<Plug>(fall-list-next)", opts)
 
-  -- Disable horizontal scrolling mappings for the list component
-  vim.keymap.map("c", "<Plug>(fall-list-left)", "<Nop>", opts)
-  vim.keymap.map("c", "<Plug>(fall-list-right)", "<Nop>", opts)
+  -- Disable <PageUp> and <PageDown> horizontal scrolling mappings in the list component.
+  vim.keymap.map("c", "<PageUp>)", "<Nop>", opts)
+  vim.keymap.map("c", "<PageDown>", "<Nop>", opts)
 end
 
 -- Function to define mappings specific to the "file" picker
@@ -163,7 +163,7 @@ vim.api.nvim_create_autocmd("User", {
 })
 ```
 
-As shown in the example above, users can disable specific default mappings by mapping them from `<Nop>`. If you want to completely disable the default mappings, you can use the `g:fall_disable_default_mapping` global variable as follows:
+As shown in the example above, users can disable specific default mappings by mapping to `<Nop>`. If you want to completely disable the default mappings, you can use the `g:fall_disable_default_mapping` global variable as follows:
 
 ##### Vim
 
