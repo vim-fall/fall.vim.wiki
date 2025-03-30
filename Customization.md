@@ -66,6 +66,8 @@ In addition, [`@vim-fall/std`] provides the following functions to refine and co
 
 | Name               | Description                                                                                               |
 |--------------------|-----------------------------------------------------------------------------------------------------------|
+| `bindSourceArgs` | Wraps a source to prepend fixed arguments (static or dynamically resolved) to its input parameters before execution. |
+| `bindCuratorArgs` | Wraps a curator to prepend fixed arguments (static or dynamically resolved) to its input parameters before execution. |
 | `refineSource`     | Applies multiple Refiners to Source to refine and process generated items.                                |
 | `refineCurator`    | Applies multiple Refiners to Curator to refine and process generated items.                               |
 | `composeSources`   | Combines multiple Sources to create a new Source that sequentially retrieves items from all Sources.      |
