@@ -78,7 +78,7 @@ my_fall_style()
 
 | Sign Name                     | Description                                                                                 |
 | :---------------------------- | :------------------------------------------------------------------------------------------ |
-| `FallListSelected`            | Indicator sign for the selected item in the list component. Defaults to `'»'`.              |
+| `FallListSelectedSign`            | Indicator sign for the selected item in the list component. Defaults to `'»'`.              |
 
 For example:
 
