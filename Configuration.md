@@ -86,7 +86,7 @@ For example:
 
 ```vim
 function! s:my_fall_style() abort
-  sign define FallListSelected text=*
+  sign define FallListSelectedSign text=*
 endfunction
 
 augroup fall_plugin_style
